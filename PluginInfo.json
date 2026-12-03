@@ -85,7 +85,7 @@
     "author": "HerokeyVN",
     "vi": "Xem các lệnh hiện có ở Bot",
     "en": "View existing commands in Bot",
-    "ver": "0.0.3"
+    "ver": "0.0.4"
   },
   {
     "file": "restart.js",

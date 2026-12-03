@@ -259,5 +259,37 @@
     "vi": "Đăng ký và tag nhanh nhóm thành viên theo chủ đề thông báo",
     "en": "Register and quickly tag notification members by topic",
     "ver": "0.0.1"
+  },
+  {
+    "file": "BaiCao.js",
+    "username": "HerokeyVN",
+    "author": "HerokeyVN",
+    "vi": "Chơi bài cào 3 lá với bot",
+    "en": "Play 3-card Bai Cao against the bot",
+    "ver": "0.0.1"
+  },
+  {
+    "file": "Roulette.js",
+    "username": "HerokeyVN",
+    "author": "HerokeyVN",
+    "vi": "Quay roulette cược đỏ đen, chẵn lẻ hoặc 1 số",
+    "en": "Spin the roulette: red/black, even/odd or a single number",
+    "ver": "0.0.1"
+  },
+  {
+    "file": "TaiXiu.js",
+    "username": "HerokeyVN",
+    "author": "HerokeyVN",
+    "vi": "Lắc 3 xúc xắc cược tài xỉu",
+    "en": "Roll 3 dice and bet over or under",
+    "ver": "0.0.1"
+  },
+  {
+    "file": "Slot.js",
+    "username": "HerokeyVN",
+    "author": "HerokeyVN",
+    "vi": "Quay slot 3 ô, ba giống nhau ăn lớn",
+    "en": "Spin the 3-reel slot, three of a kind pays big",
+    "ver": "0.0.1"
   }
 ]

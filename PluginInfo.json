@@ -292,5 +292,12 @@
     "en": "Spin the 3-reel slot, three of a kind pays big",
     "ver": "0.0.1"
   },
-  {}
+  {
+    "file": "Werewolf.js",
+    "username": "HerokeyVN",
+    "author": "HerokeyVN",
+    "vi": "Game Ma Sói trong nhóm chat, phân vai động, gửi vai qua tin nhắn riêng",
+    "en": "Werewolf party game for group chats with dynamic role drafting and private role delivery",
+    "ver": "0.1.1"
+  }
 ]

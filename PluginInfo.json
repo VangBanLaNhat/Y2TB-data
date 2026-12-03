@@ -69,7 +69,7 @@
     "author": "Yuuki",
     "vi": "Tải video Tiktok từ link!",
     "en": "Download Tiktok videos from the link!",
-    "ver": "0.1.0"
+    "ver": "0.1.5"
   },
   {
     "file": "Unsend.js",
@@ -85,7 +85,7 @@
     "author": "HerokeyVN",
     "vi": "Xem các lệnh hiện có ở Bot",
     "en": "View existing commands in Bot",
-    "ver": "0.0.1"
+    "ver": "0.0.3"
   },
   {
     "file": "restart.js",
@@ -117,7 +117,7 @@
     "author": "HerokeyVN",
     "vi": "Trò chuyện với bạn Sim vui tính (AI)",
     "en": "Talk with Sim the funny (A.I)",
-    "ver": "0.0.1"
+    "ver": "0.0.4"
   },
   {
     "file": "XPChat.js",
@@ -134,7 +134,7 @@
     "author": "HerokeyVN",
     "vi": "Khôi phục tin nhắn khi bị gỡ",
     "en": "Resend messages when deleted",
-    "ver": "0.0.1"
+    "ver": "0.0.4"
   },
   {
     "file": "ArrowChat.js",
@@ -216,7 +216,7 @@
     "author": "HerokeyVN",
     "vi": "Phát nhạc và tải video từ Youtube",
     "en": "Play music and download videos from Youtube",
-    "ver": "0.0.1"
+    "ver": "1.5.2"
   },
   {
     "file": "jpgAnime.js",
@@ -249,7 +249,7 @@
     "author": "HerokeyVN",
     "vi": "Săn thú, nuôi pet và kiếm tiền bằng Economy",
     "en": "Hunt pets and earn money with Economy",
-    "ver": "0.0.1"
+    "ver": "0.0.3"
   },
   {
     "file": "NotifyTag.js",

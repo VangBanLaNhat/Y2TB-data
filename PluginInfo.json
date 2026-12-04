@@ -177,15 +177,7 @@
     "en": "Check latency from Bot to Facebook",
     "ver": "0.0.1"
   },
-  {
-    "file": "QRcode.js",
-    "obb": "QRcode.zip",
-    "username": "HerokeyVN",
-    "author": "HerokeyVN",
-    "vi": "Quét và tạo mã QR",
-    "en": "Scan and generate QR code",
-    "ver": "0.0.1"
-  },
+  
   {
     "file": "T2Speaks.js",
     "username": "HerokeyVN",
